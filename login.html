@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Skill Barter</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #dbeafe;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            width: 85%;
+            max-width: 350px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #172554;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin: 12px 0;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius: 7px;
+        }
+
+        button {
+            width: 100%;
+            padding: 13px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 7px;
+            cursor: pointer;
+        }
+
+        p {
+            text-align: center;
+        }
+
+        a {
+            color: #2563eb;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Welcome Back!</h2>
+
+    <form onsubmit="loginUser(event)">
+        <input type="email"
+               placeholder="Email Address" required>
+
+        <input type="password"
+               placeholder="Password" required>
+
+        <button type="submit">Login</button>
+    </form>
+
+    <p>New to Skill Barter?
+        <a href="register.html">Create Account</a>
+    </p>
+    
+    <p><a href="index.html">Back to Home</a></p>
+</div>
+
+<script>
+function loginUser(event) {
+    event.preventDefault();
+    alert("Login page is working!");
+}
+</script>
+
+</body>
+</html>
